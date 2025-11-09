@@ -1,4 +1,4 @@
-import { Header } from "@/components/Header";
+import { Navigation } from "@/components/Navigation";
 import { HeroSection } from "@/components/HeroSection";
 import { FeatureCard } from "@/components/FeatureCard";
 import { PersonalityInsight } from "@/components/PersonalityInsight";
@@ -12,7 +12,7 @@ import { Brain, Heart, TrendingUp, Music, Sparkles, Zap, Users } from "lucide-re
 export default function Home() {
   return (
     <div className="min-h-screen">
-      <Header />
+      <Navigation />
       <HeroSection />
       
       {/* Features Section */}
