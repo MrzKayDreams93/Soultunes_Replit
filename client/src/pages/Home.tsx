@@ -8,6 +8,9 @@ import { MoodSpectrum } from "@/components/MoodSpectrum";
 import { StatsCard } from "@/components/StatsCard";
 import { Button } from "@/components/ui/button";
 import { Brain, Heart, TrendingUp, Music, Sparkles, Zap, Users } from "lucide-react";
+import musicImage1 from "@assets/stock_images/happy_young_people_l_7bbda39b.jpg";
+import musicImage2 from "@assets/stock_images/person_enjoying_musi_746acdf4.jpg";
+import musicImage3 from "@assets/stock_images/happy_young_people_l_cfb4c4d1.jpg";
 
 export default function Home() {
   return (
@@ -163,6 +166,64 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Music & People Section */}
+      <section className="relative overflow-hidden py-16">
+        <div className="absolute inset-0 bg-gradient-to-br from-gradient-purple/10 via-gradient-pink/10 to-gradient-blue/10"></div>
+        <div className="container px-4 relative">
+          <div className="mx-auto max-w-6xl">
+            <div className="mb-12 text-center">
+              <h2 className="mb-4 font-serif text-3xl font-bold md:text-4xl">
+                Your Music, Your Story
+              </h2>
+              <p className="text-lg text-muted-foreground">
+                Join thousands discovering themselves through sound
+              </p>
+            </div>
+            
+            <div className="grid gap-6 md:grid-cols-3 mb-12">
+              <div className="group relative overflow-hidden rounded-lg aspect-[4/5]">
+                <img 
+                  src={musicImage2} 
+                  alt="Person enjoying music" 
+                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+                <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
+                  <h3 className="font-serif text-xl font-semibold mb-2">Find Your Rhythm</h3>
+                  <p className="text-sm text-white/90">Discover what moves you</p>
+                </div>
+              </div>
+              
+              <div className="group relative overflow-hidden rounded-lg aspect-[4/5]">
+                <img 
+                  src={musicImage1} 
+                  alt="Happy people enjoying music" 
+                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+                <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
+                  <h3 className="font-serif text-xl font-semibold mb-2">Connect & Share</h3>
+                  <p className="text-sm text-white/90">Music brings us together</p>
+                </div>
+              </div>
+              
+              <div className="group relative overflow-hidden rounded-lg aspect-[4/5]">
+                <img 
+                  src={musicImage3} 
+                  alt="Music enthusiasts" 
+                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+                <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
+                  <h3 className="font-serif text-xl font-semibold mb-2">Express Yourself</h3>
+                  <p className="text-sm text-white/90">Let your soul sing</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Personality Insights Section */}
       <section className="container px-4 py-16">
         <div className="mx-auto max-w-6xl">
@@ -211,10 +272,13 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="bg-gradient-to-br from-primary/10 via-background to-accent/10 py-16">
-        <div className="container px-4">
+      <section className="relative overflow-hidden py-20">
+        <div className="absolute inset-0 bg-gradient-to-br from-gradient-purple/20 via-gradient-pink/20 to-gradient-cyan/20"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,hsl(var(--gradient-blue)/0.15),transparent_50%)]"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_50%,hsl(var(--gradient-orange)/0.15),transparent_50%)]"></div>
+        <div className="container px-4 relative">
           <div className="mx-auto max-w-3xl text-center">
-            <h2 className="mb-4 font-serif text-3xl font-bold md:text-4xl">
+            <h2 className="mb-4 font-serif text-3xl font-bold md:text-4xl bg-clip-text text-transparent bg-gradient-to-r from-gradient-purple via-gradient-pink to-gradient-blue">
               Ready to Discover Your Musical Identity?
             </h2>
             <p className="mb-8 text-lg text-muted-foreground">

@@ -59,6 +59,13 @@ export default {
           "4": "hsl(var(--chart-4) / <alpha-value>)",
           "5": "hsl(var(--chart-5) / <alpha-value>)",
         },
+        gradient: {
+          purple: "hsl(var(--gradient-purple) / <alpha-value>)",
+          blue: "hsl(var(--gradient-blue) / <alpha-value>)",
+          pink: "hsl(var(--gradient-pink) / <alpha-value>)",
+          orange: "hsl(var(--gradient-orange) / <alpha-value>)",
+          cyan: "hsl(var(--gradient-cyan) / <alpha-value>)",
+        },
         sidebar: {
           ring: "hsl(var(--sidebar-ring) / <alpha-value>)",
           DEFAULT: "hsl(var(--sidebar) / <alpha-value>)",
