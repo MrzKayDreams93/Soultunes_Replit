@@ -10,6 +10,7 @@ const navItems = [
   { path: "/analysis", label: "Analysis" },
   { path: "/playlists", label: "Playlists" },
   { path: "/collections", label: "Collections" },
+  { path: "/components", label: "Components" },
 ];
 
 export function Navigation() {

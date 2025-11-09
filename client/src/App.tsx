@@ -8,6 +8,7 @@ import Home from "@/pages/Home";
 import Analysis from "@/pages/Analysis";
 import Playlists from "@/pages/Playlists";
 import Collections from "@/pages/Collections";
+import ComponentGallery from "@/pages/ComponentGallery";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -17,6 +18,7 @@ function Router() {
       <Route path="/analysis" component={Analysis} />
       <Route path="/playlists" component={Playlists} />
       <Route path="/collections" component={Collections} />
+      <Route path="/components" component={ComponentGallery} />
       <Route component={NotFound} />
     </Switch>
   );
